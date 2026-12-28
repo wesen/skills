@@ -29,6 +29,10 @@ Record concrete passages where you:
 
 Say what you understood as well as what is missing. Distinguish a reader's inference from an explicit statement in the document. If you already know the system, describe this as a simulated newcomer reading, not independent evidence from a new reader.
 
+### Test the explanation in the reader's own words
+
+Use the comprehension exercise in the [writing guidance](references/writing-style.md) before giving the reader any corrections. Ask what the old system did, what changes, how one successful action and one failure unfold, and what they could try now. Adapt these questions to the subject. Record the reader's actual interpretation and where it came from, even when they sounded confident.
+
 ## 2. Understand the system before rewriting
 
 Read enough actual code, tests, schemas, examples and other primary evidence to understand the relevant behavior independently. Trace one representative use from entry to observable result; investigate relevant failure behavior and dependencies where the explanation depends on them. For a greenfield proposal, examine requirements and external contracts instead of inventing an implementation.
@@ -36,6 +40,8 @@ Read enough actual code, tests, schemas, examples and other primary evidence to 
 Keep concise research notes with file/symbol references and the inspected revision where available. For each important reading gap, identify whether source resolved it, the design left a decision open, or evidence remains unavailable. Reading code to learn how to implement a detail is reasonable; needing code just to understand the document's central argument is usually a repair target.
 
 Do not expand this into a general code audit. Verify the claims carrying the explanation and investigate contradictions that change its meaning. If source is unavailable, improve what can be explained from the supplied evidence and mark unresolved claims. Source inspection is not a test run.
+
+Reconstruct the prerequisite order from the reader's task. Compare what they inferred with the intended behavior and the primary evidence. If a chapter assumes a later explanation, move the prerequisite or postpone the claim. Keep construction dependencies clear when changing the reading order.
 
 ## 3. Diagnose before revising
 
@@ -65,7 +71,7 @@ Preserve the intended design and material requirements. Correct demonstrably fal
 
 ## 5. Reread the complete revised document
 
-This is the decisive second pass, not a proofreading pass or a demand for a third full draft. Read the revised document end to end as the reader's only explanation. Revisit the review notes and ask whether the actual passages now answer the questions.
+Revisit the questions that exposed a misunderstanding. Can the reader now explain the answer using only material available at that point? Distinguish your own assessment from a follow-up reading by someone else. Read the revised document end to end as the reader's only explanation. Revisit the review notes and ask whether the actual passages now answer the questions.
 
 Mentally execute important examples. Check that prose, diagrams, API sketches, decisions and implementation/test steps describe the same objects and behavior. When an explanation changes, remove or update superseded claims elsewhere. Check that additions have not buried the main argument or replaced one unexplained term with another.
 

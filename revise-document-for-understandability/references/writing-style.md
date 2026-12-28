@@ -8,6 +8,17 @@ Read the requirements and existing design in full. Inspect enough implementation
 
 Make brief research notes: the reader's task, current concepts and relationships, evidence for important claims, uncertainties and decisions needed. Keep observed results, source-based deductions and proposals distinct. A prior document is an input to verify, not proof of its own correctness. Do not imply tests were run when only source was read.
 
+## Plan the teaching order before outlining
+
+For a substantial guide, make a short teaching plan in your working notes before writing the first draft. A few lines suffice. Keep the planning process out of the guide.
+
+- Identify what the reader can already do, what project history and tools they lack, and what they should be able to explain, predict or try by the end. Assume no knowledge of predecessor projects unless the audience brief says otherwise.
+- Pick an ordinary action with a visible result. Identify the first question it raises. Work backward from each difficult conclusion to the concepts the reader needs. Sketch those dependencies before choosing headings.
+- For example, understanding a scheduling measurement may require knowing what a process owns, how its threads run and how CPU time is charged. Teach those relationships before asking the reader to compare timings.
+- Choose a teaching order separately from the build order. Readers can understand a client call before learning how to boot its server. Mark what must actually be built first in the implementation plan.
+
+Test the outline by reading each section's opening question with only the preceding material available. Move a missing prerequisite earlier or defer the dependent claim. Introduce the participants before drawing a diagram that expects readers to recognize them.
+
 ## Teach the reader, not the vocabulary list
 
 The primary quality test is understandability: can a capable newcomer explain what the system does, why this change is needed, and how the important parts work together? Technical accuracy supports that explanation, but exhaustive edge-case analysis and implementation-perfect sketches are not the writing objective. Spend detail where a reader would otherwise have to infer meaning. Treat minor corrections separately from gaps that prevent understanding.
@@ -20,7 +31,11 @@ Maintain an explanatory thread through the middle and ending, not only the intro
 
 ## First writing pass: produce a complete explanation
 
-Start with what the system does for its users, the concrete problem and the intended change. Teach enough of the existing system to explain the proposal. Historical project/process detail belongs in references unless it affects the design. Introduce local terminology before dependent claims; a later glossary cannot repair an unexplained argument.
+Open with the user's problem and the small example from the plan, before the architecture inventory. Show enough input and output to let someone with only the document predict or check a result. Say early what actually runs today, where it runs, and what extra files, tools or hardware a hands-on exercise needs.
+
+When earlier work motivates a decision, introduce the predecessor as a system in its own right. Explain who used it, what they could do, how the relevant part worked, and what question remained. Distinguish it from the proposed system even if they share a name. Translate local experiment labels into ordinary descriptions. Keep incidental chronology and long source lists in optional references.
+
+Motivate each substantial section with a goal and the obstacle left by the preceding explanation. Walk through the simplest plausible approach, where it works or fails, why the chosen mechanism helps, and what the reader can observe to check it. Let the remaining question motivate the next section. Use this reasoning in prose without repeating a fixed set of headings.
 
 Use a coherent order that fits the design: purpose and scope; current operation; evidence and problems; proposed behavior and decisions; interfaces and key flows; implementation/migration; validation; risks and unresolved decisions. This is a navigation aid, not a mandatory set of twelve headings. Put related reasoning together rather than scattering it across checklists.
 
@@ -38,13 +53,29 @@ Keep clear boundaries between current behavior, proposed changes and open decisi
 
 Prefer linked prose, concrete verbs and precise actors. Use tables for comparisons, numbered steps for sequences and diagrams for relationships or timing. Go, JavaScript, TypeScript or language-neutral pseudocode are appropriate; choose the form that communicates the contract. Label sketches and omissions. A comment saying “atomic,” “secure” or “asynchronous” does not establish the property. Runnable examples must use the actual API and state prerequisites.
 
-Include compact decision records for consequential choices: context, realistic alternatives, decision, rationale, consequences and status. Avoid duplicating the same rationale in a record, the surrounding prose and repeated summaries. Place concise review rules after their explanation. Keep terminology stable throughout the document.
+### Teach the reader to interpret evidence
+
+Introduce an experiment by stating the question, what was varied, what stayed fixed and where it ran. Distinguish a model, a host test, a deployed measurement and a proposed demonstration at the point of use. Explain units, baselines and what each comparison means. Walk through a consequential row or trace in words before drawing the conclusion. State what the evidence leaves undecided.
+
+For example, a test harness can see that a counter changed before the server crashed. The caller might see only a missing reply. Walk through a crash immediately before and immediately after the change. Explain why identical observations by the caller can conceal different outcomes, and how retrying affects each. For cumulative counters, check the starting value before attributing events to the measured interval.
+
+## Decision Records
+
+For consequential choices, record the context, simplest viable alternative, decision, rationale, consequences and status. Avoid duplicating the same rationale in a record, the surrounding prose and repeated summaries. Place concise review rules after their explanation. Keep terminology stable throughout the document.
 
 Connect the implementation plan to real entry points, affected consumers, removal/migration work and meaningful validation. Preserve required edge cases without enumerating every imaginable failure. Do not add compatibility layers or frameworks merely to make a generic pattern appear comprehensive. State performance/security/operational claims at the strength supported by evidence. Include one useful starting command or concrete navigation path when the reader needs to work in a repository; do not bury them in an inventory of commands.
 
 ## Second writing pass: diagnose first, then revise
 
 Finish and save the first draft before reviewing it. Reread the entire draft as if this were the reader's only explanation. Do not merely polish sentences. In a separate review note, record concrete passages, missing information, likely misunderstanding and the intended correction BEFORE applying revisions.
+
+### Check comprehension before suggesting edits
+
+For substantial newcomer guides, use a fresh reviewer when available and authorized. Give them only the draft, the audience description and open questions. Withhold the author's intended answers, previous critiques and source tree during the first reading. Otherwise run the same exercise yourself and label it as self-review. A model simulating a developer is not a human reader study.
+
+Ask the reader to explain the system in their own words, trace an ordinary use and a relevant failure, distinguish earlier results from what works today, and name their first practical action with the materials they have. Ask where they first had to guess, jump ahead or infer why a section mattered. Request the passage and their interpretation before asking for a suggested repair.
+
+Compare their account with the teaching plan and primary evidence. A confident wrong inference can reveal a larger gap than a request for more detail. Repair the earliest passage that allowed it. After revision, repeat the difficult questions without supplying the answer. In review-only work, report the gaps and proposed repairs instead of editing.
 
 Ask throughout, including the middle and ending:
 
@@ -63,8 +94,6 @@ Mentally execute the important examples against the stated rules. Check that the
 Revise to address the specific notes. Correct errors, add missing relationships, move definitions to the point of need and remove repetition. More length is not the objective. Preserve the first draft and review notes when requested for an experiment; otherwise choose a lightweight working format. Keep author self-assessment and experiment history out of the reader's design guide unless requested.
 
 After revision, reread the affected explanations in the context of the WHOLE document. Compare opening promises, examples, diagrams, API sketches, decisions and implementation/test steps: they must tell one consistent story. If a proposal deliberately changes an established requirement, identify that change and its reason; do not present it later as an already accepted rule. Remove superseded statements rather than leaving both versions for the reader to reconcile. Check that additions have not buried the main explanation. This final consistency read is part of the second pass, not a required third draft.
-
-A separate reviewer with only the draft is a stronger approximation of fresh eyes, when available and authorized. Have that reviewer record comprehension questions before source inspection; use targeted source reading afterward to distinguish prose gaps from technical mistakes. An author's own second pass is useful but is not independent review or a demonstrated human comprehension test.
 
 ## Evidence and handoff
 

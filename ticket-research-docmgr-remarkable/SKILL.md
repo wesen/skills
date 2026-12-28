@@ -12,7 +12,7 @@ Follow the user's requested deliverable: analysis-only does not authorize implem
 - `docmgr` owns actual ticket commands and storage contracts.
 - `diary` owns entry modes and detailed investigation format. An explicit detailed diary request requires investigation mode.
 - `remarkable-upload` owns delivery commands, auth and verification defaults. Load it for requested delivery; do not duplicate its command sequence here.
-- Writing quality: [writing style](references/writing-style.md).
+- For design and intern guides, read the [writing guidance](references/writing-style.md) before outlining. For substantial guides, plan the reader's prerequisites, opening example and teaching order before drafting. Use the comprehension check on the complete draft, with a fresh reader when authorized and available. Keep this work within the requested deliverable.
 
 ## Phase selection
 

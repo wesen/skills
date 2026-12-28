@@ -10,6 +10,10 @@
 - Test changed behavior and its dependencies. A negative test's expected failure is not automatically workflow friction.
 - Record exact meaningful failures promptly; explicit detailed-diary requests use investigation entries.
 
+## Draft a substantial guide
+- Before outlining, use the [writing guidance](writing-style.md) to map what the reader knows, what each explanation depends on and what they should be able to do. Choose the first worked example.
+- Before delivery, compare the reader's explanation of the draft with the evidence. Resolve surprising inferences at their first cause and recheck them after revision.
+
 ## Checkpoint
 - Commit a coherent validated change and record evidence/commit links once.
 - Use real milestone commands when available; otherwise existing task/changelog commands remain sufficient.

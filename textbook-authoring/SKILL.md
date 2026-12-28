@@ -29,9 +29,11 @@ Finish a complete draft, then reread it as the reader's only explanation. Note s
 
 **Foundational first.** Start with the conceptual foundation. Help the reader understand why a design decision was made before showing them how it was implemented. A reader who understands why can extend the pattern; a reader who only knows how copies it.
 
-Make this concrete before drafting the opening:
+Before outlining a substantial chapter, note the reader's starting knowledge, what they have never encountered and the action or prediction they should be able to make. Choose an example that works on the page even without a checkout. Introduce any predecessor through a task its users performed before relying on its history or results.
 
-1. List the unfamiliar concepts its explanations depend on, and introduce them in dependency order.
+Plan the whole chapter around these dependencies.
+
+1. Map the concepts each section needs. Teach them in dependency order, even if the implementation has to be built in a different order.
 2. Define each essential term before using it in a design claim. Do not compress several unexplained terms into one sentence and defer their meaning to a later glossary.
 3. Follow one small representative example through input, relevant intermediate/result data and observable output. Label sketches or proposed formats honestly rather than presenting them as current implementation.
 4. Use diagrams to explain relationships or sequences, with labels already introduced in the prose. Address the likely misunderstanding explicitly.
@@ -165,7 +167,7 @@ State the purpose of the chapter and what the reader should understand by the en
 
 ### 2. Conceptual foundation
 
-Build the mental model before showing code. Explain why the design exists before showing how it works.
+Open with a small action and its result. Before explaining implementation details, show the difficulty that makes the mechanism useful. Try the simplest approach and explain its limits. Use the next unresolved question to motivate the next section.
 
 **Good:** "If handlers returned values directly, the framework would have to decide what to do with those values. That knowledge would have to live somewhere—and it would quickly become tangled."
 
@@ -181,7 +183,7 @@ Ground the explanation in concrete implementation. Show the actual structure, no
 
 ### 4. Tables and diagrams
 
-Use these for comparisons, sequences, and architectures. They do work that prose cannot.
+Explain what was measured, under which conditions, and what changed. Walk through one revealing row with units and a baseline. Ask what an observer could infer and what only the experimenter knows. State what the result cannot establish.
 
 **Good:** A table showing UIProjection vs TimelineProjection responsibilities side by side.
 
@@ -278,11 +280,7 @@ Before writing any section, answer these:
    1.5 Reading the trace
 ```
 
-Each subsection:
-- Opens with a paragraph that develops the concept
-- Includes code or pseudocode
-- Uses tables/diagrams where they add clarity
-- Closes with key points in bullet form
+The outline illustrates one teaching order. Let each subsection resolve a question raised by the example. Choose code, a diagram, a table or prose according to what the reader needs to understand next.
 
 ## Anti-Patterns Summary
 

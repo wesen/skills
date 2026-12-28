@@ -13,6 +13,9 @@ Use this checklist before final handoff.
 
 - a new reader can explain the main concept and overall architecture from the introduction alone, without relying on later implementation details
 - essential terminology is introduced before explanations depend on it; examples and diagrams clarify the concept rather than assume it
+- the opening example makes sense without prior project knowledge or a checkout
+- predecessor results are explained in context, and the reader can tell what the evidence establishes and what remains proposed
+- the teaching order supplies prerequisites before use, even when the implementation sequence differs
 - architecture mapping is evidence-backed
 - key claims reference files
 - proposed solution includes APIs and pseudocode
@@ -31,6 +34,7 @@ Reader orientation is a manual content check, not something proved by a heading,
 ## Whole-document second pass
 
 - the author studied the system before drafting; material claims are grounded in primary evidence or labelled assumptions
+- the comprehension check identified what a reader would infer, and the revision addressed mistaken inferences at their source
 - a complete first draft was reread end to end; specific comprehension and accuracy notes preceded revisions
 - important concepts have sufficient scope/relationships; examples and transitions reveal consequential preconditions and responsibilities
 - current behavior, proposed changes, open decisions and tested results remain distinguishable
