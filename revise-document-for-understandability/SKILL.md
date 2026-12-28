@@ -7,13 +7,13 @@ description: Review and revise an existing technical design document so a capabl
 
 Make an existing document understandable to someone who lacks the author's project context. The primary test is whether that reader can explain what the system does, why the change is needed, how the important parts work together, and where to begin. Technical accuracy supports that explanation; exhaustive auditing and implementation-perfect pseudocode are not the objective.
 
-Read and apply [the writing guidance](references/writing-style.md). It contains the same generic guidance used for authoring design guides, including concrete examples, technical prose without analogies, and whole-document revision. This skill supplies the entry point for an existing document: the supplied document is your initial draft, and its wording is not a requirement to preserve.
+Read and apply [the writing guidance](../ticket-research-docmgr-remarkable/references/writing-style.md). It contains the same generic guidance used for authoring design guides, including concrete examples, technical prose without analogies, and whole-document revision. This skill supplies the entry point for an existing document: the supplied document is your initial draft, and its wording is not a requirement to preserve.
 
 ## Establish scope
 
 Use the audience, output location and editing mode in the request. Otherwise assume a technically capable developer new to this project, and revise the supplied document in place when its format and workspace allow ordinary reversible editing. Respect repository and document-specific conventions. If asked for a review only, deliver findings and suggested repairs without editing. If asked for a new version, preserve the original and write to the requested destination.
 
-This skill authorizes document work within the user's request. It does not authorize implementation changes, new architecture, publication, uploads, commits or external reviewers by itself. For authorized external reviews, use the three-perspective Pi workflow in the writing guidance. If the user specifies a different review scope or model, follow that request.
+This skill authorizes document work within the user's request. It does not authorize implementation changes, new architecture, publication, uploads, commits or external reviewers by itself. For authorized external reviews, use the single newcomer review in the writing guidance. If the user specifies a different review scope or model, follow that request.
 
 ## 1. Read as the newcomer before filling gaps from code
 
@@ -31,7 +31,7 @@ Say what you understood as well as what is missing. Distinguish a reader's infer
 
 ### Test the explanation in the reader's own words
 
-Use the comprehension exercise in the [writing guidance](references/writing-style.md) before giving the reader any corrections. Ask what the old system did, what changes, how one successful action and one failure unfold, and what they could try now. Adapt these questions to the subject. Record the reader's actual interpretation and where it came from, even when they sounded confident.
+Apply the shared newcomer review to the supplied draft. If the draft already received that review, use the existing feedback. Record the reader's actual interpretation and where it came from, even when they sounded confident.
 
 ## 2. Understand the system before rewriting
 
@@ -71,7 +71,7 @@ Preserve the intended design and material requirements. Correct demonstrably fal
 
 ## 5. Reread the complete revised document
 
-Revisit the questions that exposed a misunderstanding. Can the reader now explain the answer using only material available at that point? Distinguish your own assessment from a follow-up reading by someone else. Read the revised document end to end as the reader's only explanation. Revisit the review notes and ask whether the actual passages now answer the questions.
+Revisit the questions that exposed a misunderstanding. Can the reader now explain the answer using only material available at that point? Check this yourself against the revised draft. Read the revised document end to end as the reader's only explanation. Revisit the review notes and ask whether the actual passages now answer the questions.
 
 Mentally execute important examples. Check that prose, diagrams, API sketches, decisions and implementation/test steps describe the same objects and behavior. When an explanation changes, remove or update superseded claims elsewhere. Check that additions have not buried the main argument or replaced one unexplained term with another.
 
