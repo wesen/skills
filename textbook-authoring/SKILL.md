@@ -21,7 +21,7 @@ For technical design guides, use the generic [design-guide writing guidance](../
 
 Explain a local term's purpose at its first consequential use. Show a small concrete instance when relationships would otherwise require guessing, and explain what the reader should notice. Maintain that explanatory thread through the middle and ending. Prioritize understanding over exhaustive checklists; remove repeated rationale and details that do not help the reader.
 
-Finish a complete draft, then reread it as the reader's only explanation. Note specific comprehension gaps before revising; distinguish them from technical corrections. After revision, reconcile the examples, prose, diagrams, decisions and implementation steps across the whole document. This is part of the second pass, not a mandatory third draft. Preserve draft and review artifacts only when requested. An author's reread does not constitute independent reader testing.
+Finish a complete draft, then reread it as the reader's only explanation. Note specific comprehension gaps before revising; distinguish them from technical corrections. After revision, reconcile the examples, prose, diagrams, decisions and implementation steps across the whole document. This is part of the second pass, not a mandatory third draft. For design guides and vault reports, follow the applicable review workflow and save ticket reviews in `sources/`. Otherwise preserve draft and review artifacts only when requested. An author's reread does not constitute independent reader testing.
 
 ## The Peter Norvig Style
 

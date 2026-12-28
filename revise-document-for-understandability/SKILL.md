@@ -13,7 +13,7 @@ Read and apply [the writing guidance](references/writing-style.md). It contains 
 
 Use the audience, output location and editing mode in the request. Otherwise assume a technically capable developer new to this project, and revise the supplied document in place when its format and workspace allow ordinary reversible editing. Respect repository and document-specific conventions. If asked for a review only, deliver findings and suggested repairs without editing. If asked for a new version, preserve the original and write to the requested destination.
 
-This skill authorizes document work within the user's request. It does not authorize implementation changes, new architecture, publication, uploads, commits or external reviewers by itself. It works in Claude Code and other coding agents; it does not require a particular model or automatically launch another agent.
+This skill authorizes document work within the user's request. It does not authorize implementation changes, new architecture, publication, uploads, commits or external reviewers by itself. For authorized external reviews, use the three-perspective Pi workflow in the writing guidance. If the user specifies a different review scope or model, follow that request.
 
 ## 1. Read as the newcomer before filling gaps from code
 
@@ -53,7 +53,7 @@ Before editing, write a compact review note connecting each important problem to
 
 Separate comprehension gaps from factual corrections and unresolved design decisions. Prioritize missing purpose, relationships and sequences over minor naming or precision issues. Include repetition and section ordering when they make understanding harder. Do not turn every uncertainty into a new open-question section.
 
-Keep these notes separate from the reader-facing guide. A brief working note is sufficient; preserve named research/draft/review artifacts when requested, rather than imposing an experiment directory on every editing task.
+Keep these notes separate from the reader-facing guide. Save ticket reviews in `sources/`. Otherwise keep brief working notes and preserve additional artifacts when requested.
 
 ## 4. Revise the explanation, not just the sentences
 
