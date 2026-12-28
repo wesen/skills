@@ -7,7 +7,7 @@ Use this checklist before final handoff.
 - `docmgr ticket create-ticket` completed
 - design-doc (research report) exists
 - diary doc exists
-- sources/ directory has 15+ files
+- sources/ directory has 15+ research files, excluding editorial feedback
 - index/tasks/changelog are updated
 
 ## Source collection
@@ -21,7 +21,8 @@ Use this checklist before final handoff.
 
 ## Research report quality
 
-- Written in textbook/Norvig style (see references/writing-style.md)
+- Teaching order follows the [shared guidance](../../ticket-research-docmgr-remarkable/references/writing-style.md)
+- The [research retrospective](writing-style.md) distinguishes original claims, observed behavior, present interpretation and transferable lessons
 - Each section starts with foundational prose before technical detail
 - Original sources quoted directly with attribution
 - Comparison tables used for systematic analysis
@@ -31,9 +32,13 @@ Use this checklist before final handoff.
 - Open questions section lists genuine unknowns
 - Target 50–80 KB for a substantial research topic
 
+- One newcomer review saved in the ticket’s `sources/` before copying
+- Author verified the findings and revised the ticket draft locally
+
 ## Obsidian vault article
 
 - The vault article is at `Research/YYYY/MM/DD/` (not `Projects/`)
+- Vault text, examples, diagrams, citations and any reMarkable delivery match the revised ticket report
 - The vault article is committed and pushed to the vault repository
 - The vault article contains the FULL research report (or a slightly adapted version), not a terse summary
 - The vault article has proper YAML frontmatter (title, aliases, tags, status, type, created, repo)
@@ -71,6 +76,6 @@ Use this checklist before final handoff.
 - Include ticket path
 - Include doc paths and sizes
 - Include source count
-- Include validation status
+- Include validation status and review outcome
 - Include upload destination
 - Include open questions or residual risks

@@ -26,6 +26,10 @@ This template defines the recommended section structure for a research report. N
 
 11. **Open Questions for Future Investigation** — Genuine unknowns that the research could not resolve. Each question should explain why it matters and what would be needed to answer it.
 
+## Retrospective synthesis
+
+Use the [retrospective questions](writing-style.md) while interpreting the evidence. Before the references, bring together the finding that matters most, the conditions under which it applies and how to test whether it transfers. If earlier sections already explained it, close with the practical implication.
+
 ## Section Depth Guidelines
 
 Each section (except Executive Summary and Open Questions) should be at least 2–3 KB of prose for a substantial topic. Sections 3, 4, and 5 are typically the longest (5–10 KB each) because they contain the core technical content.

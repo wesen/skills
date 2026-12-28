@@ -17,7 +17,8 @@ The key lesson from the Newton Object Soup research project: the vault article m
 
 Load these references when writing:
 
-- `references/writing-style.md` — Norvig textbook style, anti-patterns, report-vs-article distinction
+- [Shared technical writing and review guidance](../ticket-research-docmgr-remarkable/references/writing-style.md) for prerequisite planning, evidence and the single newcomer review
+- [Research-specific guidance](references/writing-style.md) for source interpretation and retrospective analysis
 - `references/source-collection.md` — search pipeline, defuddle, PDF downloads, Kagi Assistant
 - `references/report-structure.md` — recommended section order, depth guidelines, prose patterns
 - `references/deliverable-checklist.md` — pre-handoff validation checklist
@@ -47,6 +48,7 @@ docmgr task add --ticket <TICKET-ID> --text "Web search and gather primary sourc
 docmgr task add --ticket <TICKET-ID> --text "Deep research via Kagi Assistant"
 docmgr task add --ticket <TICKET-ID> --text "Download key webpages to sources/ via defuddle"
 docmgr task add --ticket <TICKET-ID> --text "Write the research report"
+docmgr task add --ticket <TICKET-ID> --text "Review the complete draft once and revise against the evidence"
 docmgr task add --ticket <TICKET-ID> --text "Copy full report to Obsidian vault"
 docmgr task add --ticket <TICKET-ID> --text "Validate and upload to reMarkable"
 ```
@@ -75,7 +77,7 @@ Prioritize reading:
 
 ### 4) Write the research report in textbook style
 
-Follow the report structure in `references/report-structure.md` and the writing style in `references/writing-style.md`.
+Before outlining, apply the shared technical writing guidance. Choose the question a reader should be able to answer and a concrete example that makes the mechanism visible. Arrange the [report structure](references/report-structure.md) in prerequisite order. Use the [research retrospective](references/writing-style.md) to explain what the evidence established, how it changed or confirmed the initial understanding and what a future practitioner can reuse.
 
 Critical writing rules:
 
@@ -112,7 +114,9 @@ Update the diary after each major step, not just at the end.
 
 ### 6) Copy the full report to the Obsidian vault
 
-**This is the critical step that distinguishes this skill from generic research workflows.**
+Before copying, run the shared single newcomer review on the complete ticket draft using `deepseek-4.1-flash` in Pi. Save the response in the ticket's `sources/` as editorial feedback. Exclude it from the research source count and bibliography. Verify the findings against the original sources and revise the ticket report first.
+
+Use that revised report for both the vault and any reMarkable delivery. The copies share one review. Check them locally after adapting metadata and links. Do not request a second model pass.
 
 The vault article must contain the FULL research report, not a terse summary. The user has explicitly stated that terse summaries are not useful.
 
@@ -122,7 +126,7 @@ cp ttmp/.../design-doc/01-<report>.md \
    "/home/manuel/code/wesen/go-go-golems/go-go-parc/Research/YYYY/MM/DD/<Article Title>.md"
 ```
 
-Then add YAML frontmatter to the vault copy:
+Replace the ticket frontmatter with vault metadata, keeping a single YAML block at the top of the article.
 
 ```yaml
 ---
@@ -186,6 +190,7 @@ Report:
 5. reMarkable upload path and verification
 6. validation result
 7. open questions
+8. review outcome, material revisions and any limitations
 
 ## Guardrails
 

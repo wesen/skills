@@ -2,7 +2,7 @@
 
 Use this reference for the common work of teaching a technical subject and checking the explanation. The calling skill specifies the deliverable, workflow and publication rules. When several skills apply to one document, use this process once.
 
-Start with what the reader should be able to do. A design guide helps someone assess a proposed change and begin implementation. A vault report preserves what the evidence changed about our understanding. A textbook builds a skill the reader can apply elsewhere. A revision preserves the original document's purpose. Use only the relevant guidance below, especially for design decisions and implementation plans.
+Start with what the reader should be able to do. A design guide helps someone assess a proposed change and begin implementation. A vault project or research report preserves what the evidence changed about our understanding. A textbook builds a skill the reader can apply elsewhere. A revision preserves the original document's purpose. Use only the relevant guidance below, especially for design decisions and implementation plans.
 
 ## Establish understanding before drafting
 
@@ -73,7 +73,7 @@ Finish and save the first draft before reviewing it. Reread the entire draft as 
 
 ### One newcomer review
 
-For substantial design or intern guides and vault project reports, including substantive revisions, use one reviewer for one pass on the complete draft. Skip routine edits. When several skills apply, reuse the same review. For local-only work, apply the questions yourself and label it as self-review. Respect the user's scope and authorization for external review.
+For substantial design or intern guides, vault project reports and vault research reports, including substantive revisions, use one reviewer for one pass on the complete draft. Skip routine edits. When several skills apply, reuse the same review. For local-only work, apply the questions yourself and label it as self-review. Respect the user's scope and authorization for external review.
 
 Give Pi only the reader-facing draft and the intended audience. Adapt the audience below if necessary. Withhold repository context, prior feedback and intended answers. Exclude credentials and material the provider is not authorized to receive.
 

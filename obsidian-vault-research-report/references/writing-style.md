@@ -1,6 +1,22 @@
 # Writing Style for Research Reports
 
-This style guide governs the primary research report written in the ticket workspace (the ttmp design-doc). It is based on the Peter Norvig textbook style and the lessons from the Newton Object Soup research project.
+Use the [shared technical writing and review guidance](../../ticket-research-docmgr-remarkable/references/writing-style.md) for teaching order, examples and review. Apply the following questions to the research evidence.
+
+## Build a retrospective from the sources
+
+Begin with the question that prompted the investigation. Keep the original designers' beliefs, the investigator's starting assumptions and the report's present conclusions distinct.
+
+- What problem did the original authors face? Which constraints and alternatives did they describe at the time?
+- What did the evidence confirm, overturn or leave undecided? Walk through the observation or passage that makes the difference.
+- Where did the published design and actual behavior diverge? Check dates, versions and configurations before treating two accounts as contradictory. If only a proposal survives, say what remains unknown about deployment.
+- Which decision would you keep or change today, and under what conditions? Identify hindsight as your recommendation. Explain what evidence would change it.
+- What should a future engineer still find useful in five years? Give a mechanism, a condition under which the lesson holds and a practical way to check it elsewhere.
+
+Use these questions where the record supports them. Never invent an initial belief, failed implementation or reversal. Keep search history in the diary.
+
+For example, suppose a storage demonstration closes an application normally and successfully reads a saved value after reopening. That observation establishes the result for a clean shutdown. It leaves power loss during a write untested. A useful comparison would identify which interruption each system actually handled and what the reader would need to observe after recovery.
+
+Cite the edition, section or run beside the claim. Trace search summaries to primary sources. Label reconstructed code and diagrams so readers can distinguish the report's interpretation from an original implementation.
 
 ## The Core Principle: Foundational Prose Before Technical Detail
 
