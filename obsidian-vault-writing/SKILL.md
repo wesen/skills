@@ -1,6 +1,6 @@
 ---
 name: obsidian-vault-writing
-description: Append-only Obsidian vault writing workflow for Manuel's vault at /home/manuel/code/wesen/go-go-golems/go-go-parc. Create new project notes, article/playbook-style knowledge notes, or new dated follow-up notes without overwriting historical notes unless the user explicitly asks. Use when the user mentions the Obsidian vault, asks to add a project description, wants a note modeled after an existing Projects/PROJ note such as PROJ - ZK Tool, wants a reusable ARTICLE/playbook/knowledge entry, or asks to include metadata such as the project date, repo directory, status, tags, and current purpose.
+description: Append-only Obsidian vault writing workflow for Manuel's vault at /home/manuel/code/wesen/go-go-golems/go-go-parc. Teach and review vault project reports with DeepSeek in Pi. Create new project notes, article/playbook-style knowledge notes, or new dated follow-up notes without overwriting historical notes unless the user explicitly asks. Use when the user mentions the Obsidian vault, asks to add a project description, wants a note modeled after an existing Projects/PROJ note such as PROJ - ZK Tool, wants a reusable ARTICLE/playbook/knowledge entry, or asks to include metadata such as the project date, repo directory, status, tags, and current purpose.
 ---
 
 # Obsidian Vault Writing
@@ -86,6 +86,19 @@ Prefer local sources first:
 - tests that reveal semantics,
 - any example note the user provided,
 - existing vault notes that establish the user's style for this kind of writing.
+
+### Plan the explanation before outlining a report
+
+For every vault project report, including substantive updates, do this planning and the review in step 6. Routine filing, metadata edits and short status notes do not need a model review.
+
+Assume a capable developer who has never seen this project, earlier reports or the ticket. Decide what they should be able to explain and verify after reading. Pick a concrete example from the evidence and work backwards from the result to the concepts needed to understand it. Arrange sections in prerequisite order, even when discovery or implementation happened in a different order. Use the section lists below as prompts.
+
+- Open with what the system does, who uses it, the problem they encountered and what changed. If an earlier system matters, describe how it worked and where it fell short before drawing lessons from it.
+- Start each major section with the question the previous example leaves open. Explain the simplest plausible solution and why it worked or fell short. Introduce local terms by purpose before using them in diagrams or code.
+- Follow the same input through the components to an observable result. Explain what changes hands, who owns the state and how a reader can tell where a failure occurred. Include a wrong guess and the evidence that corrected it when the record supports one.
+- Interpret the evidence in the report itself. For measurements give the setup, baseline, units and what the comparison establishes. Distinguish code inspection, simulation and observations on a real system. Identify what remains inferred or planned. Link the exact source or run so a reader can check it.
+- End with a concrete check a newcomer can try, its expected observation and the question it leaves unanswered. Keep the explanation usable without opening the linked repository.
+
 ### 3. Write the right kind of durable note, not a changelog
 
 #### Project-note shape (`PROJ - ...`)
@@ -245,6 +258,30 @@ For tags:
 - Include a short `current status` section for project notes when the implementation is evolving.
 - Include `open questions` and `near-term next steps` when the system or pattern is still evolving.
 - For knowledge/article notes, make sure the note generalizes beyond the triggering incident rather than reading like a postmortem dump.
+
+### 6. Review the complete report before publication
+
+Run a fresh newcomer review in Pi with `deepseek-4.1-flash` before committing, pushing or handing off a finished report. Give the reviewer only the draft, its reader-facing figures where available, the audience and open questions. Withhold the ticket, author notes, expected answers and previous reviews. For a Markdown draft, run this from the directory containing the report, substituting its filename.
+
+```sh
+pi -p --model lunaroute/deepseek-4.1-flash \
+  --no-session --no-tools --no-context-files \
+  'Read as a new developer with no project history. Use only the report.
+   Explain in your own words what the system does and what changed.
+   Trace the example from input to result. Where could it fail?
+   What actually ran, what does that establish, and what is uncertain?
+   What would you try first and what would you expect to observe?
+   For each gap, quote the earliest confusing passage, say what you
+   inferred, and identify what was missing or taught too late.
+   Flag unseen figures. Do not fill gaps from outside knowledge.' < "report.md"
+```
+
+Relative image links alone do not supply the images to Pi. Check embedded figures, captions and links in the rendered note yourself. If the requested review cannot run, flag the blocker before publication and obtain agreement before substituting a different reviewer.
+
+Compare the retelling with the source evidence. Separate factual mistakes from missing prerequisites and ambiguous wording. Repair the first point where the reader went astray, then reconcile the example, prose, diagrams and conclusions. Repeat the difficult questions in a fresh Pi session on the revised report when the first reading exposed gaps. Resolve material misunderstandings before publishing.
+
+Keep review notes out of the report. Tell the user which model reviewed it, what changed and any remaining limits. Describe this as a simulated newcomer review.
+
 ## Writing Rules
 
 Use these rules strictly:
