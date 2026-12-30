@@ -155,7 +155,7 @@ Notice:
 
 ### 1. Opening paragraph
 
-State the purpose of the chapter and what the reader should understand by the end. Not a summary of contents—a statement of intent.
+Open a technical book or guide with an overview of the project, architecture, scope and organization. Open each subsequent chapter with its subject and what the reader should understand by the end. Use descriptive technical headings so the table of contents doubles as a reference.
 
 **Good:** "This chapter explains how the Hub routes commands to handlers and why handlers publish events rather than returning values. Understanding this pattern is essential for every phase that follows."
 
@@ -163,7 +163,7 @@ State the purpose of the chapter and what the reader should understand by the en
 
 ### 2. Conceptual foundation
 
-Open with a small action and its result. Before explaining implementation details, show the difficulty that makes the mechanism useful. Try the simplest approach and explain its limits. Use the next unresolved question to motivate the next section.
+After introducing a mechanism, work through a small example in that section. Show the action, the result and the limitation that motivates the design. Keep the example local to the concepts it teaches.
 
 **Good:** "If handlers returned values directly, the framework would have to decide what to do with those values. That knowledge would have to live somewhere—and it would quickly become tangled."
 

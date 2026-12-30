@@ -69,6 +69,8 @@ Use the writing reference to produce a coherent, complete document. Keep passage
 
 Preserve the intended design and material requirements. Correct demonstrably false descriptions with evidence, but do not silently substitute architectural preferences or settle open policy decisions. Label sketches, assumptions and omissions. Surface contradictions that require an author decision and explain their consequences. Keep substantive corrections visible in the handoff.
 
+For engineering guides, check the introduction and table of contents separately. If a scenario precedes the project overview, move it to the section that explains its mechanism. Replace narrative headings with the technical terms a reader would search for. Update any affected links, cross-references and callbacks in the conclusion.
+
 ## 5. Reread the complete revised document
 
 Revisit the questions that exposed a misunderstanding. Can the reader now explain the answer using only material available at that point? Check this yourself against the revised draft. Read the revised document end to end as the reader's only explanation. Revisit the review notes and ask whether the actual passages now answer the questions.

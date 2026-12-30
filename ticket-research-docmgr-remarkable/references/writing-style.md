@@ -19,7 +19,7 @@ For a substantial document, make a short teaching plan in your working notes bef
 - For example, understanding a scheduling measurement may require knowing what a process owns, how its threads run and how CPU time is charged. Teach those relationships before asking the reader to compare timings.
 - Choose a teaching order separately from the build order and the chronology of discovery. Readers can understand a client call before learning how to boot its server. Mark what must actually be built first in the implementation plan.
 
-Test the outline by reading each section's opening question with only the preceding material available. Move a missing prerequisite earlier or defer the dependent claim. Introduce the participants before drawing a diagram that expects readers to recognize them.
+Test whether each section's purpose is clear from the material that precedes it. Use questions to plan the explanation and check prerequisite knowledge. Move a missing prerequisite earlier or defer the dependent claim. Introduce the participants before drawing a diagram that expects readers to recognize them.
 
 ## Teach the reader, not the vocabulary list
 
@@ -33,7 +33,11 @@ Maintain an explanatory thread through the middle and ending, not only the intro
 
 ## First writing pass: produce a complete explanation
 
-Open with the user's problem and the small example from the plan, before the architecture inventory. Show enough input and output to let someone with only the document predict or check a result. Say early what actually runs today, where it runs, and what extra files, tools or hardware a hands-on exercise needs.
+For engineering design documents, intern guides and textbook introductions, begin with a project overview. Explain what the system does, the problem it addresses, its main components and how they interact. State the scope of the document and distinguish current behavior from proposed work. In a long guide, give readers a short map of the chapters.
+
+Use concise technical headings that identify the subject, mechanism or decision. Prefer “System overview”, “Buffer ownership” and “Display labels and hit testing” over conversational questions, teasers or references to a story. Use the terms a reader would look up in a manual.
+
+Place worked examples in the sections that explain the relevant mechanisms. A delayed click belongs in the section on input routing. Introduce the mechanism, then show enough input, intermediate state and output to let the reader predict or check the result. State any required files, tools or hardware before the exercise. Keep a task-first opening when the user asks for a walkthrough or the document is a procedure.
 
 When earlier work motivates a decision, introduce the predecessor as a system in its own right. Explain who used it, what they could do, how the relevant part worked, and what question remained. Distinguish it from the proposed system even if they share a name. Translate local experiment labels into ordinary descriptions. Keep incidental chronology and long source lists in optional references.
 
@@ -94,6 +98,8 @@ Check that Pi returned a substantive response. Save the review in the ticket’s
 The author checks the reader's interpretation against primary evidence, repairs the earliest source of confusion and verifies the revision locally. Do not launch additional reviewers or an automatic follow-up. For review-only requests, deliver findings and suggested repairs without editing. Describe any model feedback as a simulated reading.
 
 ### Check comprehension throughout the document
+
+For engineering guides, read the table of contents on its own. Can a new reader identify the system's structure and locate a specific mechanism or implementation step? Revise vague headings. Then read the introduction on its own and check that it explains the project and scope without requiring the reader to follow an example first.
 
 Ask throughout, including the middle and ending:
 
